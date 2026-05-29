@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Graciano Barbosa - Desenvolvedor Full Stack com 3+ anos de experiência em Python, Django, Docker e Cloud.">
+    <meta name="theme-color" content="#1a1a1a">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Graciano Barbosa - Full Stack Developer">
+    <meta property="og:description" content="Portfolio de Graciano Barbosa Lima Junior - Desenvolvedor Full Stack com expertise em Python, Django, Docker, AWS e DevOps.">
+    <meta property="og:type" content="website">
+    
+    <title>Graciano Barbosa - Full Stack Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">GB</a>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#experience" class="nav-link">Experiência</a>
+                <a href="#projects" class="nav-link">Projetos</a>
+                <a href="#tech-stack" class="nav-link">Tech Stack</a>
+                <a href="#contact" class="nav-link">Contato</a>
+            </div>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Graciano Barbosa</h1>
+                <p class="hero-subtitle">Desenvolvedor Full Stack</p>
+                <p class="hero-description">Transformo ideias em soluções digitais escaláveis usando Python, Django, Docker e tecnologias cloud. 3+ anos criando impacto real para usuários.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Anos de Experiência</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4+</span>
+                        <span class="stat-label">Empresas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10k+</span>
+                        <span class="stat-label">Usuários Impactados</span>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#" class="btn btn-secondary" download>Download CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Sou um desenvolvedor de software apaixonado por criar soluções que impactam a vida real das pessoas. Tenho experiência em desenvolvimento full-stack, com forte foco em backend (Python/Django) e infraestrutura cloud (Docker, AWS).</p>
+                    <p>Nos últimos 3+ anos, trabalhei em sistemas críticos que impactaram milhares de usuários, desde aplicações de tráfego intenso até plataformas de transformação digital em ambientes cloud.</p>
+                    <p>Sou curioso por natureza, sempre buscando aprender novas tecnologias e melhorar minhas práticas de desenvolvimento. Tenho certificação AWS Cloud Practitioner e participei ativamente em arquiteturas de microserviços, CI/CD e otimização de infraestrutura.</p>
+                </div>
+                <div class="about-skills">
+                    <h3>Competências Principais</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <strong>Backend</strong>
+                            <p>Python, Django, DRF, Flask, Celery</p>
+                        </div>
+                        <div class="skill-item">
+                            <strong>DevOps & Cloud</strong>
+                            <p>Docker, AWS, CI/CD, Jenkins, NGINX</p>
+                        </div>
+                        <div class="skill-item">
+                            <strong>Banco de Dados</strong>
+                            <p>PostgreSQL, MySQL, Redis, MongoDB</p>
+                        </div>
+                        <div class="skill-item">
+                            <strong>Frontend</strong>
+                            <p>HTML5, CSS3, JavaScript, Bootstrap, jQuery</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>Experiência Profissional</h2>
+            <div class="experience-grid">
+                <!-- M2A Tecnologia -->
+                <article class="experience-card">
+                    <div class="card-header">
+                        <h3>Full Stack Developer</h3>
+                        <span class="company">M2A Tecnologia</span>
+                    </div>
+                    <p class="period">2025 - Atualmente | Fortaleza, CE</p>
+                    <ul class="responsibilities">
+                        <li>Manutenção em sistema que impacta várias prefeituras no nordeste</li>
+                        <li>Transformação de sistema monolítico para distribuído em ambiente cloud</li>
+                        <li>Debug de erros em ambiente de produção</li>
+                    </ul>
+                    <div class="tech-badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">Django</span>
+                        <span class="badge">Docker</span>
+                        <span class="badge">Redis</span>
+                        <span class="badge">PostgreSQL</span>
+                    </div>
+                </article>
+
+                <!-- FCPC (mais recente) -->
+                <article class="experience-card">
+                    <div class="card-header">
+                        <h3>Full Stack Developer</h3>
+                        <span class="company">FCPC</span>
+                    </div>
+                    <p class="period">2022 - 2024 | Fortaleza, CE</p>
+                    <ul class="responsibilities">
+                        <li>Desenvolvimento de aplicação de tráfego intenso com Docker, Redis, MySQL e Celery</li>
+                        <li>Projeção de API REST segura para visualização de grandes volumes de dados</li>
+                        <li>Implantação de Jenkins no servidor VPS para agilidade no deploy</li>
+                    </ul>
+                    <div class="tech-badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">Django</span>
+                        <span class="badge">Jenkins</span>
+                        <span class="badge">MySQL</span>
+                        <span class="badge">Redis</span>
+                    </div>
+                </article>
+
+                <!-- FCPC Mobile -->
+                <article class="experience-card">
+                    <div class="card-header">
+                        <h3>Mobile Developer</h3>
+                        <span class="company">FCPC</span>
+                    </div>
+                    <p class="period">2021 - 2022 | Fortaleza, CE</p>
+                    <ul class="responsibilities">
+                        <li>Desenvolvimento de aplicações móveis híbridas usando Flutter</li>
+                        <li>Colaboração com stakeholders para definição de requisitos</li>
+                        <li>Reuniões periódicas para feedback sobre andamento do projeto</li>
+                    </ul>
+                    <div class="tech-badges">
+                        <span class="badge">Flutter</span>
+                        <span class="badge">SQLite</span>
+                        <span class="badge">Firebase</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Projetos em Destaque</h2>
+            <div class="projects-grid">
+                <!-- Casa da Moeda Pessoal -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Casa da Moeda Pessoal</h3>
+                        <span class="project-type">Open Source</span>
+                    </div>
+                    <p class="project-description">Aplicação web full stack para simplificar o monitoramento e análise de gastos pessoais ou empresariais, substituindo planilhas complexas por uma interface visual intuitiva.</p>
+                    <ul class="project-highlights">
+                        <li>Sistema de categorias para análise detalhada de despesas</li>
+                        <li>Nginx como balanceador de carga</li>
+                        <li>Containerização completa com Docker</li>
+                    </ul>
+                    <div class="tech-badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">Django</span>
+                        <span class="badge">PostgreSQL</span>
+                        <span class="badge">Docker</span>
+                        <span class="badge">Nginx</span>
+                    </div>
+                    <a href="https://github.com/Graciano-B-L-Junior/cdmp_django" class="project-link">Ver no GitHub →</a>
+                </article>
+
+                <!-- Real Time Chat Kubernetes -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Real Time Chat Kubernetes</h3>
+                        <span class="project-type">Estudo</span>
+                    </div>
+                    <p class="project-description">Sistema de chat em tempo real focado no aprendizado prático de orquestração de containers com Kubernetes e comunicação bidirecional via WebSockets.</p>
+                    <ul class="project-highlights">
+                        <li>Comunicação em tempo real com WebSockets</li>
+                        <li>Infraestrutura escalável com Kubernetes</li>
+                        <li>Integração Flask + MySQL distribuída</li>
+                    </ul>
+                    <div class="tech-badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">Flask</span>
+                        <span class="badge">Kubernetes</span>
+                        <span class="badge">WebSockets</span>
+                        <span class="badge">MySQL</span>
+                    </div>
+                    <a href="https://github.com/Graciano-B-L-Junior/real_time_chat_kubernets" class="project-link">Ver no GitHub →</a>
+                </article>
+
+                <!-- Doc2PdfQueue -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Doc2PdfQueue</h3>
+                        <span class="project-type">Estudo</span>
+                    </div>
+                    <p class="project-description">Arquitetura de microserviços para processamento assíncrono de arquivos, realizando a conversão de documentos para PDF com escalabilidade e desacoplamento.</p>
+                    <ul class="project-highlights">
+                        <li>RabbitMQ para gerenciamento de filas</li>
+                        <li>Serviços isolados para autenticação e processamento</li>
+                        <li>Foco em escalabilidade e desacoplamento</li>
+                    </ul>
+                    <div class="tech-badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">RabbitMQ</span>
+                        <span class="badge">Microserviços</span>
+                        <span class="badge">Docker</span>
+                        <span class="badge">JWT</span>
+                    </div>
+                    <a href="https://github.com/Graciano-B-L-Junior/doc2pdfqueue" class="project-link">Ver no GitHub →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech-stack" class="tech-stack">
+        <div class="container">
+            <h2>Tech Stack</h2>
+            <p class="section-subtitle">Ferramentas e tecnologias que uso para construir projetos</p>
+            
+            <div class="tech-filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="devops">DevOps & Cloud</button>
+                <button class="filter-btn" data-filter="database">Banco de Dados</button>
+            </div>
+            
+            <div class="tech-grid" id="techGrid">
+                <!-- Backend -->
+                <div class="tech-item" data-category="backend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="40" fill="#3776ab"/>
+                        <text x="50" y="65" font-size="40" font-weight="bold" fill="white" text-anchor="middle">Py</text>
+                    </svg>
+                    <p>Python</p>
+                </div>
+                <div class="tech-item" data-category="backend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#092e20"/>
+                        <text x="50" y="60" font-size="24" font-weight="bold" fill="white" text-anchor="middle">DJ</text>
+                    </svg>
+                    <p>Django</p>
+                </div>
+                <div class="tech-item" data-category="backend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#000000"/>
+                        <text x="50" y="60" font-size="20" font-weight="bold" fill="#68a063" text-anchor="middle">DRF</text>
+                    </svg>
+                    <p>Django REST Framework</p>
+                </div>
+                <div class="tech-item" data-category="backend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#004b87"/>
+                        <text x="50" y="65" font-size="35" font-weight="bold" fill="white" text-anchor="middle">F</text>
+                    </svg>
+                    <p>Flask</p>
+                </div>
+                <div class="tech-item" data-category="backend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#1a8917"/>
+                        <text x="50" y="65" font-size="30" font-weight="bold" fill="white" text-anchor="middle">C</text>
+                    </svg>
+                    <p>Celery</p>
+                </div>
+                <div class="tech-item" data-category="backend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#39424d"/>
+                        <text x="50" y="65" font-size="28" font-weight="bold" fill="white" text-anchor="middle">JS</text>
+                    </svg>
+                    <p>Node.js</p>
+                </div>
+
+                <!-- Frontend -->
+                <div class="tech-item" data-category="frontend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#e34c26"/>
+                        <text x="50" y="65" font-size="35" font-weight="bold" fill="white" text-anchor="middle">H</text>
+                    </svg>
+                    <p>HTML5</p>
+                </div>
+                <div class="tech-item" data-category="frontend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#1572b6"/>
+                        <text x="50" y="65" font-size="35" font-weight="bold" fill="white" text-anchor="middle">C</text>
+                    </svg>
+                    <p>CSS3</p>
+                </div>
+                <div class="tech-item" data-category="frontend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#f7df1e"/>
+                        <text x="50" y="65" font-size="35" font-weight="bold" fill="#222" text-anchor="middle">JS</text>
+                    </svg>
+                    <p>JavaScript</p>
+                </div>
+                <div class="tech-item" data-category="frontend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#7952b3"/>
+                        <text x="50" y="65" font-size="25" font-weight="bold" fill="white" text-anchor="middle">BS</text>
+                    </svg>
+                    <p>Bootstrap</p>
+                </div>
+                <div class="tech-item" data-category="frontend">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#764abc"/>
+                        <text x="50" y="65" font-size="28" font-weight="bold" fill="white" text-anchor="middle">Jq</text>
+                    </svg>
+                    <p>jQuery</p>
+                </div>
+
+                <!-- DevOps & Cloud -->
+                <div class="tech-item" data-category="devops">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#2496ed"/>
+                        <text x="50" y="65" font-size="30" font-weight="bold" fill="white" text-anchor="middle">D</text>
+                    </svg>
+                    <p>Docker</p>
+                </div>
+                <div class="tech-item" data-category="devops">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#326ce5"/>
+                        <text x="50" y="65" font-size="25" font-weight="bold" fill="white" text-anchor="middle">K8s</text>
+                    </svg>
+                    <p>Kubernetes</p>
+                </div>
+                <div class="tech-item" data-category="devops">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#ff9900"/>
+                        <text x="50" y="65" font-size="30" font-weight="bold" fill="white" text-anchor="middle">A</text>
+                    </svg>
+                    <p>AWS</p>
+                </div>
+                <div class="tech-item" data-category="devops">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#0078d4"/>
+                        <text x="50" y="60" font-size="20" font-weight="bold" fill="white" text-anchor="middle">GCP</text>
+                    </svg>
+                    <p>Google Cloud</p>
+                </div>
+                <div class="tech-item" data-category="devops">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#e34637"/>
+                        <text x="50" y="65" font-size="28" font-weight="bold" fill="white" text-anchor="middle">CI</text>
+                    </svg>
+                    <p>CI/CD</p>
+                </div>
+                <div class="tech-item" data-category="devops">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#009639"/>
+                        <text x="50" y="65" font-size="25" font-weight="bold" fill="white" text-anchor="middle">Ng</text>
+                    </svg>
+                    <p>NGINX</p>
+                </div>
+                <div class="tech-item" data-category="devops">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#d82c20"/>
+                        <text x="50" y="65" font-size="28" font-weight="bold" fill="white" text-anchor="middle">J</text>
+                    </svg>
+                    <p>Jenkins</p>
+                </div>
+
+                <!-- Database -->
+                <div class="tech-item" data-category="database">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#336791"/>
+                        <text x="50" y="60" font-size="18" font-weight="bold" fill="white" text-anchor="middle">PG</text>
+                    </svg>
+                    <p>PostgreSQL</p>
+                </div>
+                <div class="tech-item" data-category="database">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#00758f"/>
+                        <text x="50" y="65" font-size="28" font-weight="bold" fill="white" text-anchor="middle">M</text>
+                    </svg>
+                    <p>MySQL</p>
+                </div>
+                <div class="tech-item" data-category="database">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#dc382d"/>
+                        <text x="50" y="65" font-size="28" font-weight="bold" fill="white" text-anchor="middle">R</text>
+                    </svg>
+                    <p>Redis</p>
+                </div>
+                <div class="tech-item" data-category="database">
+                    <svg class="tech-icon" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#13aa52"/>
+                        <text x="50" y="65" font-size="25" font-weight="bold" fill="white" text-anchor="middle">Db</text>
+                    </svg>
+                    <p>MongoDB</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Vamos Conversar</h2>
+            <p class="section-subtitle">Interessado em colaborar? Conecte-se comigo nas redes ou envie um e-mail!</p>
+            
+            <div class="contact-links">
+                <a href="https://github.com/Graciano-B-L-Junior" class="contact-card" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                    <span>GitHub</span>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/graciano-junior/" class="contact-card" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/>
+                    </svg>
+                    <span>LinkedIn</span>
+                </a>
+                
+                <a href="mailto:gracianobarbosalimajunior@gmail.com" class="contact-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        <path d="m22 7-10 5L2 7"></path>
+                    </svg>
+                    <span>Email</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="year">2026</span> Graciano Barbosa. Todos os direitos reservados.</p>
+                <p>Desenvolvido com <span class="heart">❤️</span> usando HTML, CSS e JavaScript vanilla</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/theme-toggle.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
